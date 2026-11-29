@@ -4,10 +4,6 @@
     "commodity_name": "Beras Premium",
     "trend": [
       {
-        "price_date": "2026-10-29",
-        "avg_price": 15175.42
-      },
-      {
         "price_date": "2026-10-30",
         "avg_price": 14869.82
       },
@@ -126,6 +122,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 14658.95
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 14991.07
       }
     ]
   },
@@ -133,10 +133,6 @@
     "commodity_id": 2,
     "commodity_name": "Beras Medium",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 13034.37
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 13152.03
@@ -256,6 +252,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 12729.74
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 12704.42
       }
     ]
   },
@@ -263,10 +263,6 @@
     "commodity_id": 3,
     "commodity_name": "Cabai Rawit Merah",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 44241.66
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 45150.88
@@ -385,7 +381,11 @@
       },
       {
         "price_date": "2026-11-28",
-        "avg_price": 45868.32
+        "avg_price": 44210.69
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 45000.25
       }
     ]
   },
@@ -393,10 +393,6 @@
     "commodity_id": 4,
     "commodity_name": "Bawang Merah",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 35092.54
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 35409.31
@@ -516,6 +512,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 34272.37
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 34204.21
       }
     ]
   },
@@ -523,10 +523,6 @@
     "commodity_id": 5,
     "commodity_name": "Telur Ayam Ras",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 25774.35
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 26156.52
@@ -646,6 +642,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 25984.53
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 25729.13
       }
     ]
   },
@@ -653,10 +653,6 @@
     "commodity_id": 6,
     "commodity_name": "Daging Sapi",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 119063.76
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 120317.28
@@ -776,6 +772,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 118646.3
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 117505.28
       }
     ]
   },
@@ -783,10 +783,6 @@
     "commodity_id": 7,
     "commodity_name": "Daging Ayam Ras",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 33198.66
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 33071.71
@@ -906,6 +902,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 32656.2
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 32540.27
       }
     ]
   },
@@ -913,10 +913,6 @@
     "commodity_id": 8,
     "commodity_name": "Minyak Goreng Curah",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 17770.49
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 17841.97
@@ -1036,6 +1032,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 18208.3
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 17752.74
       }
     ]
   },
@@ -1043,10 +1043,6 @@
     "commodity_id": 9,
     "commodity_name": "Gula Pasir",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 17284.71
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 16867.36
@@ -1166,6 +1162,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 16905.54
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 16808.23
       }
     ]
   },
@@ -1173,10 +1173,6 @@
     "commodity_id": 10,
     "commodity_name": "Bawang Putih",
     "trend": [
-      {
-        "price_date": "2026-10-29",
-        "avg_price": 38100.47
-      },
       {
         "price_date": "2026-10-30",
         "avg_price": 38444.39
@@ -1296,6 +1292,10 @@
       {
         "price_date": "2026-11-28",
         "avg_price": 37210.0
+      },
+      {
+        "price_date": "2026-11-29",
+        "avg_price": 37136.0
       }
     ]
   }
