@@ -1,6 +1,6 @@
 {
   "1D": {
-    "target_date": "2026-12-11",
+    "target_date": "2026-12-12",
     "anomalies": [
       {
         "market_id": 1,
@@ -10,15 +10,15 @@
         "longitude": 112.7373,
         "commodity_id": 3,
         "commodity_name": "Cabai Rawit Merah",
-        "price_date": "2026-12-11",
-        "current_price": 58838.15,
-        "avg_price_7d": 48479.03,
-        "price_increase_pct": 21.36824932347038
+        "price_date": "2026-12-12",
+        "current_price": 57159.31,
+        "avg_price_7d": 45880.5,
+        "price_increase_pct": 24.58301457046021
       }
     ]
   },
   "3D": {
-    "target_date": "2026-12-11",
+    "target_date": "2026-12-12",
     "anomalies": [
       {
         "market_id": 1,
@@ -28,15 +28,15 @@
         "longitude": 112.7373,
         "commodity_id": 3,
         "commodity_name": "Cabai Rawit Merah",
-        "price_date": "2026-12-11",
-        "current_price": 58838.15,
-        "avg_price_7d": 47219.526666666665,
-        "price_increase_pct": 24.60554807199113
+        "price_date": "2026-12-12",
+        "current_price": 57159.31,
+        "avg_price_7d": 46536.493333333325,
+        "price_increase_pct": 22.82685244583679
       }
     ]
   },
   "1W": {
-    "target_date": "2026-12-11",
+    "target_date": "2026-12-12",
     "anomalies": [
       {
         "market_id": 1,
@@ -46,15 +46,15 @@
         "longitude": 112.7373,
         "commodity_id": 3,
         "commodity_name": "Cabai Rawit Merah",
-        "price_date": "2026-12-11",
-        "current_price": 58838.15,
-        "avg_price_7d": 46603.57857142857,
-        "price_increase_pct": 26.25242911296973
+        "price_date": "2026-12-12",
+        "current_price": 57159.31,
+        "avg_price_7d": 46720.642857142855,
+        "price_increase_pct": 22.34273011776685
       }
     ]
   },
   "1M": {
-    "target_date": "2026-12-11",
+    "target_date": "2026-12-12",
     "anomalies": [
       {
         "market_id": 1,
@@ -64,10 +64,10 @@
         "longitude": 112.7373,
         "commodity_id": 3,
         "commodity_name": "Cabai Rawit Merah",
-        "price_date": "2026-12-11",
-        "current_price": 58838.15,
-        "avg_price_7d": 46124.75666666667,
-        "price_increase_pct": 27.563057785237095
+        "price_date": "2026-12-12",
+        "current_price": 57159.31,
+        "avg_price_7d": 46159.87700000001,
+        "price_increase_pct": 23.82899113877619
       }
     ]
   }
